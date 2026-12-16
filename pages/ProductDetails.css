@@ -1,0 +1,7 @@
+.product-image {
+  aspect-ratio: 4/3;
+}
+
+.product-image.try-on {
+  aspect-ratio: 16/9;
+}

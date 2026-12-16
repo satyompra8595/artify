@@ -1,0 +1,8 @@
+{
+  "name": "ARtifyAR",
+  "description": "A full-stack e-commerce platform with AR Virtual Try-On capabilities for eyewear and accessories, powered by MediaPipe and Three.js.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
